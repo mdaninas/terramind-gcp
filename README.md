@@ -67,8 +67,9 @@ and `make demo-offline` provide the equivalent setup and sample analysis.
 
 ### Run the demo with Docker
 
-The `main` container tag tracks the default branch. Once the GitHub Packages
-container is public, pull it and start the offline demo with Docker:
+Pull the public container and start the offline demo with Docker. The `main` tag
+tracks the default branch. For a fixed version, see the
+[release tags in GitHub Packages](https://github.com/mdaninas/terramind-gcp/pkgs/container/terramind-gcp).
 
 ```sh
 docker pull --platform linux/amd64 ghcr.io/mdaninas/terramind-gcp:main
