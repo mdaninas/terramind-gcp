@@ -65,6 +65,19 @@ installation downloads packages; the analysis itself makes no provider calls.
 The commands above also work in PowerShell. With GNU Make installed, `make setup`
 and `make demo-offline` provide the equivalent setup and sample analysis.
 
+### Run the demo with Docker
+
+The `main` container tag tracks the default branch. Once the GitHub Packages
+container is public, pull it and start the offline demo with Docker:
+
+```sh
+docker pull --platform linux/amd64 ghcr.io/mdaninas/terramind-gcp:main
+docker run --rm --platform linux/amd64 -p 127.0.0.1:8080:8080 ghcr.io/mdaninas/terramind-gcp:main
+```
+
+Open [the local demo](http://127.0.0.1:8080/demo) and select
+**Analyze synthetic sample**. The demo runs locally without Google Cloud credentials.
+
 ## Report interface
 
 Start the local API and report interface:
